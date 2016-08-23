@@ -1,0 +1,3 @@
+Welcome to the Unofficial Game Development Club of Moanalua High School! We're an uncharted club that basically focuses on the programming languages of C#, C++, and JavaScript. Currently, the projects we're working on are;
+... the recruitment game/video that deals with the Google Cardboard VR, created in Unity or Blender.
+... Daniel and Braxton's STEM Capstone project dealing with VR assisted learning to build a personal computer (PC).
